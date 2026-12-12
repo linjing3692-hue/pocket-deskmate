@@ -6,7 +6,7 @@
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
-  "id": "/pocket-deskmate/",
+  "id": "/pocket-deskmate-v2/",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
