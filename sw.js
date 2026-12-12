@@ -1,7 +1,7 @@
 /* 포켓 데스크메이트 - 오프라인 캐시 서비스 워커
    네트워크 우선: 새 버전이 올라오면 다음 실행 때 바로 반영되고,
    인터넷이 없으면 저장해 둔 마지막 화면을 보여 줍니다. */
-const CACHE_NAME = 'pocket-deskmate-v1';
+const CACHE_NAME = 'pocket-deskmate-v2';
 const PRECACHE = [
   './',
   './index.html',

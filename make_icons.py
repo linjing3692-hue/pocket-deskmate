@@ -1,14 +1,24 @@
 #!/usr/bin/env python3
-"""포켓 데스크메이트 PWA 아이콘 생성 (포근 래서판다, 파스텔 톤)."""
+"""포켓 데스크메이트 PWA 아이콘 생성.
+
+선택된 아이콘: 🌸 더스티 로즈 하트 달력 (뮤트 파스텔 + 회색 한 방울 톤).
+달력 후보 1번(cand-1-rose) 스타일을 그대로 1024 기준으로 다시 그려서
+모든 PWA 규격(48~512, maskable 192/512, apple-touch 180)을 만든다.
+maskable 아이콘은 안전 영역을 고려해 80% 크기로 가운데 배치한다.
+"""
 from PIL import Image, ImageDraw
 
-S = 1024
-INK = (69, 41, 30, 255)        # #45291E
-FUR = (217, 91, 50, 255)       # #D95B32
-FUR_D = (201, 78, 40, 255)     # #C94E28
-CREAM = (255, 253, 248, 255)   # #FFFDF8
-BLUSH = (255, 154, 164, 235)
-NOSE = (140, 51, 26, 255)      # #8C331A
+BASE = 512          # 원본 좌표 기준
+CANVAS = 1024       # 렌더링 캔버스
+
+BG_TOP = (244, 239, 240)
+BG_BOT = (232, 223, 226)
+HEADER = (214, 168, 178)
+BODY = (251, 248, 246)
+INK = (92, 78, 82)
+ACCENT = (204, 138, 152)
+RING = (242, 235, 232)
+DOT = (224, 214, 216, 255)
 
 
 def vertical_gradient(size, top, bottom):
@@ -25,76 +35,66 @@ def vertical_gradient(size, top, bottom):
     return img.resize((size, size), Image.BILINEAR)
 
 
-def draw_redpanda(canvas_size=S, scale=1.0):
-    """scale 1.0 = 캐릭터가 캔버스의 약 78% 차지 (마스커블 안전 영역 고려)."""
-    img = vertical_gradient(canvas_size, (255, 246, 248), (255, 225, 233))
+def draw_heart(d, cx, cy, r, fill):
+    d.ellipse([cx - r, cy - r * 0.65, cx + r * 0.08, cy + r * 0.43], fill=fill)
+    d.ellipse([cx - r * 0.08, cy - r * 0.65, cx + r, cy + r * 0.43], fill=fill)
+    d.polygon([
+        (cx - r * 0.94, cy + r * 0.05),
+        (cx + r * 0.94, cy + r * 0.05),
+        (cx, cy + r * 1.05),
+    ], fill=fill)
+
+
+def draw_calendar_icon(canvas=CANVAS, scale=1.0):
+    img = vertical_gradient(canvas, BG_TOP, BG_BOT)
     d = ImageDraw.Draw(img, "RGBA")
 
-    cx = canvas_size / 2
-    cy = canvas_size * 0.55
-    k = canvas_size / 1024 * scale
+    cx = cy = canvas / 2.0
+    k = canvas / BASE * scale
 
     def X(v):
-        return cx + (v - 512) * k
+        return cx + (v - BASE / 2.0) * k
 
     def Y(v):
-        return cy + (v - 512) * k
+        return cy + (v - BASE / 2.0) * k
 
-    def R(v):
-        return v * k
+    def box(x0, y0, x1, y1):
+        return [X(x0), Y(y0), X(x1), Y(y1)]
 
-    # 귀 (흰 테두리 삼각형 + 안쪽 주황)
-    lw = max(2, int(R(20)))
-    ears = [
-        [(300, 400), (250, 205), (445, 300)],
-        [(724, 400), (774, 205), (579, 300)],
-    ]
-    for pts in ears:
-        d.polygon([(X(pts[0][0]), Y(pts[0][1])), (X(pts[1][0]), Y(pts[1][1])),
-                   (X(pts[2][0]), Y(pts[2][1]))], fill=CREAM, outline=INK, width=lw)
-    inner = [
-        [(322, 360), (295, 245), (410, 305)],
-        [(702, 360), (729, 245), (614, 305)],
-    ]
-    for pts in inner:
-        d.polygon([(X(pts[0][0]), Y(pts[0][1])), (X(pts[1][0]), Y(pts[1][1])),
-                   (X(pts[2][0]), Y(pts[2][1]))], fill=FUR_D)
+    def lw(w):
+        return max(1, round(w * k))
 
-    # 얼굴
-    d.ellipse([X(212), Y(290), X(812), Y(830)], fill=FUR, outline=INK, width=lw)
+    r = lambda v: v * k  # noqa: E731
 
-    # 눈썹 무늬
-    d.ellipse([X(330), Y(378), X(460), Y(432)], fill=CREAM)
-    d.ellipse([X(564), Y(378), X(694), Y(432)], fill=CREAM)
+    # 부드러운 그림자
+    d.rounded_rectangle(box(82, 118, 434, 434), radius=r(54), fill=(80, 70, 75, 22))
 
-    # 볼 (흰 털)
-    d.ellipse([X(258), Y(560), X(430), Y(700)], fill=CREAM)
-    d.ellipse([X(594), Y(560), X(766), Y(700)], fill=CREAM)
+    # 달력 본체 (채우기)
+    x0, y0, x1, y1 = 80, 108, 432, 424
+    d.rounded_rectangle(box(x0, y0, x1, y1), radius=r(52), fill=BODY)
 
-    # 주둥이
-    d.ellipse([X(392), Y(618), X(632), Y(800)], fill=CREAM)
+    # 상단 헤더 띠 (채우기) — 아래 모서리는 직각으로 채워 넣는다
+    d.rounded_rectangle(box(x0, y0, x1, y0 + 106), radius=r(52), fill=HEADER)
+    d.rectangle([X(x0), Y(y0 + 52), X(x1), Y(y0 + 106)], fill=HEADER)
 
-    # 볼터치
-    d.ellipse([X(300), Y(660), X(388), Y(716)], fill=BLUSH)
-    d.ellipse([X(636), Y(660), X(724), Y(716)], fill=BLUSH)
+    # 본체 테두리를 맨 위에 그려 헤더 윗모서리와 매끈하게 잇는다
+    d.rounded_rectangle(box(x0, y0, x1, y1), radius=r(52), outline=INK, width=lw(7))
+    d.line([(X(x0) + lw(3), Y(y0 + 106)), (X(x1) - lw(3), Y(y0 + 106))], fill=INK, width=lw(6))
 
-    # 눈
-    for ex in (400, 624):
-        d.ellipse([X(ex - 42), Y(492), X(ex + 42), Y(578)], fill=INK)
-        d.ellipse([X(ex - 26), Y(504), X(ex - 4), Y(528)], fill=(255, 255, 255, 255))
-        d.ellipse([X(ex + 10), Y(552), X(ex + 24), Y(568)], fill=(255, 255, 255, 200))
+    # 고리 2개
+    for rx in (168, 344):
+        d.rounded_rectangle(box(rx - 14, 72, rx + 14, 134), radius=r(14), fill=RING, outline=INK, width=lw(6))
 
-    # 코
-    d.ellipse([X(470), Y(596), X(554), Y(650)], fill=INK)
+    # 날짜 칸 3x2 + 가운데 하트
+    cols = (154, 256, 358)
+    rows = (268, 352)
+    for ri, ry in enumerate(rows):
+        for ci, ccx in enumerate(cols):
+            if ri == 0 and ci == 1:
+                draw_heart(d, X(ccx), Y(ry), r(24), ACCENT)
+            else:
+                d.ellipse(box(ccx - 16, ry - 16, ccx + 16, ry + 16), fill=DOT)
 
-    # 입 (미소)
-    d.arc([X(470), Y(636), X(554), Y(706)], start=20, end=160, fill=INK, width=max(2, int(R(18))))
-
-    # 귀여운 하트 한 점
-    d.ellipse([X(700), Y(300), X(760), Y(360)], fill=(255, 133, 161, 190))
-    d.ellipse([X(750), Y(300), X(810), Y(360)], fill=(255, 133, 161, 190))
-    d.polygon([(X(700), Y(335)), (X(810), Y(335)), (X(755), Y(400))],
-              fill=(255, 133, 161, 190))
     return img
 
 
@@ -103,13 +103,14 @@ def save(img, path, size):
 
 
 if __name__ == "__main__":
-    full = draw_redpanda(S, 1.0)
-    full.save("icon-source-1024.png")
+    full = draw_calendar_icon(CANVAS, 1.0)
+    full.save("icon-source-1024.png")  # .gitignore 대상
     for size in (48, 72, 96, 144, 192, 256, 384, 512):
         save(full, f"icon-{size}.png", size)
     save(full, "apple-touch-icon.png", 180)
-    # 마스커블(안전 영역 80%): 캐릭터를 조금 줄여 여백 확보
-    maskable = draw_redpanda(S, 0.82)
+
+    # maskable: 안전 영역(80%) 안에 달력이 들어오도록 축소 배치
+    maskable = draw_calendar_icon(CANVAS, 0.80)
     save(maskable, "icon-maskable-512.png", 512)
     save(maskable, "icon-maskable-192.png", 192)
     print("icons written")
