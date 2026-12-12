@@ -17,145 +17,145 @@
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <style>
   :root {
-    --bg: #F6F3F4;
+    --bg: #F9F2F4;
     --card: #FEFDFD;
-    --card-soft: #F3EFF0;
-    --accent: #C3A2AA;
-    --accent-deep: #8F5B68;
-    --accent-soft: #EBE0E3;
+    --card-soft: #F7EEF0;
+    --accent: #CB9EA9;
+    --accent-deep: #995666;
+    --accent-soft: #F0DEE3;
     --text: #3A3133;
     --text-sub: #766A6D;
-    --border: #E2DADC;
-    --shadow: 0 4px 14px rgba(143, 91, 104, 0.1);
-    --sat: #5E7AA1;
-    --sun: #B04F5F;
+    --border: #E6D9DC;
+    --shadow: 0 4px 14px rgba(153, 86, 102, 0.1);
+    --sat: #597AA8;
+    --sun: #B54B5C;
     --font-title: 'Jua', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-body: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
     --font-hand: 'Gaegu', 'Pretendard', sans-serif;
   }
 
   [data-theme="cat"] {
-    --bg: #F7F5F3; --card: #FEFEFD; --card-soft: #F3F2EF; --accent: #C9B99C; --accent-deep: #887149; --accent-soft: #EDE7DE;
-    --text: #3B3730; --text-sub: #787268; --border: #E3DFD8; --shadow: 0 4px 14px rgba(136, 113, 73, 0.1);
+    --bg: #F9F5F0; --card: #FEFEFD; --card-soft: #F4F2EC; --accent: #CDB894; --accent-deep: #8C703D; --accent-soft: #F0E6D8;
+    --text: #3B3730; --text-sub: #787268; --border: #E5DED4; --shadow: 0 4px 14px rgba(140, 112, 61, 0.1);
   }
 
   [data-theme="bear"] {
-    --bg: #F6F5F3; --card: #FEFDFD; --card-soft: #F3F1EF; --accent: #C2B0A3; --accent-deep: #8A705C; --accent-soft: #EAE5E1;
-    --text: #393532; --text-sub: #766F6B; --border: #E1DDDA; --shadow: 0 4px 14px rgba(138, 112, 92, 0.1);
+    --bg: #F7F5F0; --card: #FEFDFD; --card-soft: #F5F1EC; --accent: #C9AF9C; --accent-deep: #916E52; --accent-soft: #EEE5DD;
+    --text: #393532; --text-sub: #766F6B; --border: #E4DDD7; --shadow: 0 4px 14px rgba(145, 110, 82, 0.1);
   }
 
   [data-theme="chick"] {
-    --bg: #F8F6F2; --card: #FEFEFD; --card-soft: #F4F3EE; --accent: #D0C295; --accent-deep: #86753C; --accent-soft: #EFEADC;
-    --text: #3D392E; --text-sub: #7A7666; --border: #E5E2D7; --shadow: 0 4px 14px rgba(134, 117, 60, 0.1);
+    --bg: #F9F6EF; --card: #FEFEFD; --card-soft: #F5F3EB; --accent: #D2C28D; --accent-deep: #89742F; --accent-soft: #F0EAD7;
+    --text: #3D392E; --text-sub: #7A7666; --border: #E7E2D3; --shadow: 0 4px 14px rgba(137, 116, 47, 0.1);
   }
 
   [data-theme="puppy"] {
-    --bg: #F3F5F7; --card: #FDFDFE; --card-soft: #EFF1F3; --accent: #9CB6C9; --accent-deep: #527B98; --accent-soft: #DEE7ED;
-    --text: #30363B; --text-sub: #687278; --border: #D8DFE3; --shadow: 0 4px 14px rgba(82, 123, 152, 0.1);
+    --bg: #F1F6FA; --card: #FDFDFE; --card-soft: #EDF2F6; --accent: #93B7D1; --accent-deep: #447BA3; --accent-soft: #D9E7F1;
+    --text: #30363B; --text-sub: #687278; --border: #D4DFE6; --shadow: 0 4px 14px rgba(68, 123, 163, 0.1);
   }
 
   [data-theme="panda"] {
-    --bg: #F3F7F5; --card: #FDFEFE; --card-soft: #EFF3F2; --accent: #9FC6B9; --accent-deep: #4A7D6C; --accent-soft: #DFECE8;
-    --text: #313A37; --text-sub: #697773; --border: #D9E3DF; --shadow: 0 4px 14px rgba(74, 125, 108, 0.1);
+    --bg: #F1F7F4; --card: #FDFEFE; --card-soft: #EBF4F2; --accent: #96C8B8; --accent-deep: #3A7F68; --accent-soft: #D9EDE7;
+    --text: #313A37; --text-sub: #697773; --border: #D5E4DE; --shadow: 0 4px 14px rgba(58, 127, 104, 0.1);
   }
 
   [data-theme="hamster"] {
-    --bg: #F7F4F3; --card: #FEFDFD; --card-soft: #F3F0EF; --accent: #CBAA9A; --accent-deep: #9B6950; --accent-soft: #EDE3DE;
-    --text: #3C3430; --text-sub: #796D68; --border: #E4DCD8; --shadow: 0 4px 14px rgba(155, 105, 80, 0.1);
+    --bg: #FAF3F1; --card: #FEFDFD; --card-soft: #F6EFED; --accent: #D2A793; --accent-deep: #A26647; --accent-soft: #F2E2DA;
+    --text: #3C3430; --text-sub: #796D68; --border: #E8DCD5; --shadow: 0 4px 14px rgba(162, 102, 71, 0.1);
   }
 
   [data-theme="frog"] {
-    --bg: #F4F7F3; --card: #FDFEFD; --card-soft: #F0F3EF; --accent: #ACC5A0; --accent-deep: #5E7E4E; --accent-soft: #E4EBE0;
-    --text: #343A31; --text-sub: #6E776A; --border: #DCE2D9; --shadow: 0 4px 14px rgba(94, 126, 78, 0.1);
+    --bg: #F2F7F1; --card: #FDFEFD; --card-soft: #EEF4ED; --accent: #A9C69A; --accent-deep: #587F44; --accent-soft: #E2ECDC;
+    --text: #343A31; --text-sub: #6E776A; --border: #DAE2D6; --shadow: 0 4px 14px rgba(88, 127, 68, 0.1);
   }
 
   [data-theme="fox"] {
-    --bg: #F7F4F2; --card: #FEFDFD; --card-soft: #F4F0EE; --accent: #CDAD98; --accent-deep: #9A6B4C; --accent-soft: #EEE4DD;
-    --text: #3C342F; --text-sub: #796E67; --border: #E4DDD8; --shadow: 0 4px 14px rgba(154, 107, 76, 0.1);
+    --bg: #F9F3F0; --card: #FEFDFD; --card-soft: #F7EFEC; --accent: #D3AB90; --accent-deep: #A16943; --accent-soft: #F2E4D9;
+    --text: #3C342F; --text-sub: #796E67; --border: #E7DCD5; --shadow: 0 4px 14px rgba(161, 105, 67, 0.1);
   }
 
   [data-theme="penguin"] {
-    --bg: #F3F5F7; --card: #FDFEFE; --card-soft: #EFF2F3; --accent: #9FB9C6; --accent-deep: #537A8D; --accent-soft: #DFE8EC;
-    --text: #31373A; --text-sub: #697377; --border: #D9DFE3; --shadow: 0 4px 14px rgba(83, 122, 141, 0.1);
+    --bg: #F1F6FA; --card: #FDFEFE; --card-soft: #EBF3F5; --accent: #95BBCD; --accent-deep: #407C98; --accent-soft: #DAE9F1;
+    --text: #31373A; --text-sub: #697377; --border: #D5DFE6; --shadow: 0 4px 14px rgba(64, 124, 152, 0.1);
   }
 
   [data-theme="unicorn"] {
-    --bg: #F5F3F7; --card: #FDFDFE; --card-soft: #F1EFF3; --accent: #B29FC6; --accent-deep: #755794; --accent-soft: #E6DFEC;
-    --text: #36313A; --text-sub: #706977; --border: #DED9E3; --shadow: 0 4px 14px rgba(117, 87, 148, 0.1);
+    --bg: #F6F3FA; --card: #FDFDFE; --card-soft: #F2EFF6; --accent: #B49ECC; --accent-deep: #78549C; --accent-soft: #E8DEF0;
+    --text: #36313A; --text-sub: #706977; --border: #DFD9E6; --shadow: 0 4px 14px rgba(120, 84, 156, 0.1);
   }
 
   [data-theme="koala"] {
-    --bg: #F4F4F6; --card: #FDFDFE; --card-soft: #F0F0F2; --accent: #A6ACBF; --accent-deep: #636C88; --accent-soft: #E2E4E9;
-    --text: #333439; --text-sub: #6C6E75; --border: #DBDCE1; --shadow: 0 4px 14px rgba(99, 108, 136, 0.1);
+    --bg: #F4F4F8; --card: #FDFDFE; --card-soft: #EFEFF4; --accent: #A3ABC7; --accent-deep: #5F6C91; --accent-soft: #E0E4EE;
+    --text: #333439; --text-sub: #6C6E75; --border: #DADCE5; --shadow: 0 4px 14px rgba(95, 108, 145, 0.1);
   }
 
   [data-theme="redpanda"] {
-    --bg: #F7F4F3; --card: #FEFDFD; --card-soft: #F3F0EF; --accent: #C8A79D; --accent-deep: #966454; --accent-soft: #ECE2DF;
-    --text: #3B3330; --text-sub: #786C69; --border: #E3DBD9; --shadow: 0 4px 14px rgba(150, 100, 84, 0.1);
+    --bg: #FAF3F1; --card: #FEFDFD; --card-soft: #F6EFED; --accent: #CFA598; --accent-deep: #9D614D; --accent-soft: #F1E1DB;
+    --text: #3B3330; --text-sub: #786C69; --border: #E7DAD7; --shadow: 0 4px 14px rgba(157, 97, 77, 0.1);
   }
 
   @media (prefers-color-scheme: dark) {
     :root {
-    --bg: #211C1D;
+    --bg: #231B1D;
     --card: #2C2527;
-    --card-soft: #372F31;
-    --accent: #BE9DA5;
-    --accent-deep: #9D6C78;
-    --accent-soft: #4C3D41;
+    --card-soft: #392F31;
+    --accent: #C79AA5;
+    --accent-deep: #A76777;
+    --accent-soft: #503C41;
     --text: #F1EFEF;
     --text-sub: #BCB4B6;
-    --border: #52474A;
-    --shadow: 0 4px 14px rgba(157, 108, 120, 0.35);
-    --sat: #A2B4CD;
-    --sun: #CE8D98;
+    --border: #55464A;
+    --shadow: 0 4px 14px rgba(167, 103, 119, 0.35);
+    --sat: #9CB5D6;
+    --sun: #D68A96;
     }
     [data-theme="cat"] {
-      --bg: #22201B; --card: #2E2A24; --card-soft: #39352D; --accent: #C3B397; --accent-deep: #8E7852; --accent-soft: #4F483B;
-      --text: #F1F0EE; --text-sub: #BDB9B2; --border: #534E46;
+      --bg: #222019; --card: #2E2A24; --card-soft: #3A342A; --accent: #C7B28F; --accent-deep: #927747; --accent-soft: #514736;
+      --text: #F1F0EE; --text-sub: #BDB9B2; --border: #544D43;
     }
     [data-theme="bear"] {
-      --bg: #211E1C; --card: #2C2826; --card-soft: #37322F; --accent: #BCAB9F; --accent-deep: #8D7562; --accent-soft: #4C443E;
-      --text: #F1F0EF; --text-sub: #BBB7B4; --border: #514C48;
+      --bg: #221E1A; --card: #2C2826; --card-soft: #39312D; --accent: #C2AA98; --accent-deep: #947359; --accent-soft: #4F433B;
+      --text: #F1F0EF; --text-sub: #BBB7B4; --border: #534C45;
     }
     [data-theme="chick"] {
-      --bg: #23211A; --card: #2F2C23; --card-soft: #3B372B; --accent: #C9BC91; --accent-deep: #897943; --accent-soft: #524C38;
-      --text: #F1F1EE; --text-sub: #BEBBB1; --border: #555144;
+      --bg: #232118; --card: #2F2C23; --card-soft: #3C3729; --accent: #CBBC88; --accent-deep: #8C7836; --accent-soft: #534C34;
+      --text: #F1F1EE; --text-sub: #BEBBB1; --border: #555142;
     }
     [data-theme="puppy"] {
-      --bg: #1B1F22; --card: #242A2E; --card-soft: #2D3439; --accent: #97B1C3; --accent-deep: #59809B; --accent-soft: #3B474F;
-      --text: #EEF0F1; --text-sub: #B2B8BD; --border: #464E53;
+      --bg: #192024; --card: #242A2E; --card-soft: #2A353C; --accent: #8EB2CB; --accent-deep: #4B81A6; --accent-soft: #364853;
+      --text: #EEF0F1; --text-sub: #B2B8BD; --border: #434E56;
     }
     [data-theme="panda"] {
-      --bg: #1B2220; --card: #252D2A; --card-soft: #2E3835; --accent: #9AC0B4; --accent-deep: #528473; --accent-soft: #3C4E48;
-      --text: #EFF1F0; --text-sub: #B3BCB9; --border: #47524E;
+      --bg: #18221F; --card: #252D2A; --card-soft: #2C3935; --accent: #91C2B3; --accent-deep: #438770; --accent-soft: #374F47;
+      --text: #EFF1F0; --text-sub: #B3BCB9; --border: #44534D;
     }
     [data-theme="hamster"] {
-      --bg: #231D1B; --card: #2E2724; --card-soft: #3A312C; --accent: #C5A696; --accent-deep: #9E6F57; --accent-soft: #50413A;
-      --text: #F1EFEE; --text-sub: #BDB6B2; --border: #544A45;
+      --bg: #251C1A; --card: #2E2724; --card-soft: #3C312A; --accent: #CBA48F; --accent-deep: #A56C4E; --accent-soft: #534037;
+      --text: #F1EFEE; --text-sub: #BDB6B2; --border: #574943;
     }
     [data-theme="frog"] {
-      --bg: #1E221C; --card: #272D25; --card-soft: #31382E; --accent: #A8BF9C; --accent-deep: #638254; --accent-soft: #424D3D;
-      --text: #EFF1EF; --text-sub: #B6BCB3; --border: #4B5247;
+      --bg: #1E231B; --card: #272D25; --card-soft: #30392D; --accent: #A4C196; --accent-deep: #5D844B; --accent-soft: #404D3A;
+      --text: #EFF1EF; --text-sub: #B6BCB3; --border: #4A5245;
     }
     [data-theme="fox"] {
-      --bg: #231E1A; --card: #2E2823; --card-soft: #3A322C; --accent: #C6A894; --accent-deep: #9D7153; --accent-soft: #514339;
-      --text: #F1EFEE; --text-sub: #BEB6B2; --border: #544B45;
+      --bg: #241E18; --card: #2E2823; --card-soft: #3C312A; --accent: #CCA78D; --accent-deep: #A46F4A; --accent-soft: #544236;
+      --text: #F1EFEE; --text-sub: #BEB6B2; --border: #564A43;
     }
     [data-theme="penguin"] {
-      --bg: #1B2022; --card: #252A2D; --card-soft: #2E3538; --accent: #9AB4C0; --accent-deep: #5A7E91; --accent-soft: #3C484E;
-      --text: #EFF0F1; --text-sub: #B3B9BC; --border: #474E52;
+      --bg: #192024; --card: #252A2D; --card-soft: #2B353A; --accent: #8FB6C7; --accent-deep: #49809C; --accent-soft: #374851;
+      --text: #EFF0F1; --text-sub: #B3B9BC; --border: #444F55;
     }
     [data-theme="unicorn"] {
-      --bg: #1F1B22; --card: #29252D; --card-soft: #332E38; --accent: #AD9AC0; --accent-deep: #8568A1; --accent-soft: #453C4E;
-      --text: #F0EFF1; --text-sub: #B8B3BC; --border: #4C4752;
+      --bg: #201B23; --card: #29252D; --card-soft: #332E39; --accent: #AF99C6; --accent-deep: #8865A9; --accent-soft: #463C51;
+      --text: #F0EFF1; --text-sub: #B8B3BC; --border: #4D4755;
     }
     [data-theme="koala"] {
-      --bg: #1D1E21; --card: #26272B; --card-soft: #303136; --accent: #A2A8B9; --accent-deep: #707994; --accent-soft: #3F424A;
-      --text: #EFEFF0; --text-sub: #B5B6BA; --border: #494B50;
+      --bg: #1C1E23; --card: #26272B; --card-soft: #2F3138; --accent: #9EA8C1; --accent-deep: #6C799E; --accent-soft: #3E424E;
+      --text: #EFEFF0; --text-sub: #B5B6BA; --border: #484B53;
     }
     [data-theme="redpanda"] {
-      --bg: #221D1B; --card: #2D2624; --card-soft: #39302D; --accent: #C2A299; --accent-deep: #A06E5F; --accent-soft: #4E403B;
-      --text: #F1EFEE; --text-sub: #BDB5B3; --border: #534946;
+      --bg: #241C1A; --card: #2D2624; --card-soft: #3B2F2C; --accent: #C99F94; --accent-deep: #A86A58; --accent-soft: #523F38;
+      --text: #F1EFEE; --text-sub: #BDB5B3; --border: #564844;
     }
   }
 
@@ -657,48 +657,6 @@
     flex-shrink: 0;
   }
 
-  /* Mini Widgets on Home */
-  .mini-stats {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 8px;
-    margin-bottom: 8px;
-    width: 100%;
-  }
-  .stat-box {
-    background: var(--card);
-    border: 2px solid var(--border);
-    border-radius: 18px;
-    padding: 9px 8px;
-    text-align: center;
-    cursor: pointer;
-    box-shadow: var(--shadow);
-    min-width: 0;
-  }
-  .stat-label {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--text-sub);
-    margin-bottom: 2px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .stat-val {
-    font-family: var(--font-title);
-    font-size: 18px;
-    color: var(--accent-deep);
-    line-height: 1.2;
-  }
-  .stat-sub {
-    font-size: 10px;
-    color: var(--text-sub);
-    margin-top: 1px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
   /* D-Day Mode Toggle */
   .mode-toggle {
     display: grid;
@@ -871,6 +829,40 @@
   }
 
   /* D-Day */
+  .dday-card {
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  /* 날짜 칸이 좁아 흐릿하게 보이던 문제: 제목과 한 줄에 끼워 넣지 않고 한 줄을 다 쓰게 했어요 */
+  .dday-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 10px;
+  }
+  .dday-form-row {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+  }
+  .dday-form-row .btn {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .dday-date-input {
+    flex: 1;
+    min-width: 0;
+    min-height: 38px;
+    text-align: left;
+    color: var(--text);
+    font-size: 13px;
+  }
+  .dday-date-input::-webkit-date-and-time-value { text-align: left; }
+
   .dday-item {
     display: flex;
     align-items: center;
@@ -1220,19 +1212,6 @@
       </div>
 
       <div>
-        <div class="mini-stats">
-          <div class="stat-box" id="goCountdownBox">
-            <div class="stat-label" id="miniCountdownLabel">⏰ 퇴근까지</div>
-            <div class="stat-val" id="miniCountdownVal">--:--:--</div>
-            <div class="stat-sub" id="miniCountdownSub">눌러서 시간 바꾸기</div>
-          </div>
-          <div class="stat-box" id="goDdayBox">
-            <div class="stat-label" id="miniDdayLabel">⏳ 다가오는 디데이</div>
-            <div class="stat-val" id="miniDdayVal">-</div>
-            <div class="stat-sub" id="miniDdaySub">눌러서 관리하기</div>
-          </div>
-        </div>
-
         <div class="card" style="margin-bottom:0;">
           <div class="card-head">
             <h2 class="card-title">⏳ 내 디데이</h2>
@@ -1336,45 +1315,31 @@
     </div>
   </div>
 
-  <!-- D-DAY & COUNTDOWN VIEW -->
+  <!-- D-DAY VIEW -->
   <div class="view" id="view-dday">
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title">⏰ 퇴근 · 목표 카운트다운</h2>
-        </div>
-        <div style="text-align:center; padding: 6px 0 12px;">
-          <div style="font-size:12px; color:var(--text-sub); font-weight:700;" id="cdDisplayLabel">퇴근까지 남은 시간</div>
-          <div style="font-family:var(--font-title); font-size:32px; color:var(--accent-deep); margin: 2px 0;" id="cdBigTimer">00:00:00</div>
-        </div>
-        <div class="input-row">
-          <input type="text" class="input" id="cdLabelInput" placeholder="예: 퇴근, 점심, 운동">
-          <input type="time" class="input" id="cdTimeInput" style="max-width:125px">
-          <button class="btn" id="cdSaveBtn">저장</button>
+    <div class="card dday-card">
+      <div class="card-head">
+        <h2 class="card-title">⏳ 디데이 관리</h2>
+        <span class="pill" id="ddayCountPill">0개</span>
+      </div>
+      <div class="emoji-bar-wrap">
+        <div class="emoji-bar-row">
+          <div class="emoji-strip" id="ddayEmojiStrip"></div>
+          <button type="button" class="emoji-more-btn" id="ddayMoreStickerBtn">+ 더보기</button>
         </div>
       </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title">⏳ 디데이 관리</h2>
-        </div>
-        <div class="emoji-bar-wrap">
-          <div class="emoji-bar-row">
-            <div class="emoji-strip" id="ddayEmojiStrip"></div>
-            <button type="button" class="emoji-more-btn" id="ddayMoreStickerBtn">+ 더보기</button>
-          </div>
-        </div>
-        <div class="mode-toggle" id="ddayModeToggle">
-          <button type="button" class="mode-btn active" data-mode="down">⏳ 남은 날 (D-)</button>
-          <button type="button" class="mode-btn" data-mode="up">💕 지나온 날 (D+1부터)</button>
-        </div>
-        <div class="input-row" style="flex-wrap:wrap;">
-          <input type="text" class="input" id="ddayTitleInput" placeholder="예: 크리스마스, 연애 시작일">
-          <input type="date" class="input" id="ddayDateInput" style="max-width:150px">
+      <div class="mode-toggle" id="ddayModeToggle">
+        <button type="button" class="mode-btn active" data-mode="down">⏳ 남은 날 (D-)</button>
+        <button type="button" class="mode-btn" data-mode="up">💕 지나온 날 (D+1부터)</button>
+      </div>
+      <div class="dday-form">
+        <input type="text" class="input" id="ddayTitleInput" placeholder="예: 크리스마스, 연애 시작일">
+        <div class="dday-form-row">
+          <input type="date" class="input dday-date-input" id="ddayDateInput" aria-label="디데이 날짜">
           <button class="btn" id="ddayAddBtn">등록</button>
         </div>
-        <div id="ddayList"></div>
       </div>
+      <div id="ddayList"></div>
     </div>
   </div>
 
@@ -1405,7 +1370,7 @@
 <div class="sticker-modal-bg" id="stickerModalBg">
   <div class="sticker-modal">
     <div class="sticker-modal-head">
-      <h3 class="card-title" style="margin:0;">🎀 스티커 더보기 (210종)</h3>
+      <h3 class="card-title" style="margin:0;" id="stickerModalTitle">🎀 스티커 더보기</h3>
       <button class="btn-soft" id="stickerModalClose">닫기 ✕</button>
     </div>
     <div class="sticker-modal-body" id="stickerModalBody"></div>
@@ -1437,18 +1402,19 @@
   const QUICK_STICKERS = ['✨', '🎀', '🍓', '☕', '💊', '🛍️', '🎂', '✈️', '💪', '📝', '💕', '🌙', '🐰', '🍀'];
 
   const STICKER_CATEGORIES = [
-    { name: '✨ 자주 쓰는 · 할 일', items: ['✨', '📌', '📝', '✅', '⏰', '🔔', '💼', '💻', '📞', '💌', '📦', '🧹', '🧺', '🗓️', '✏️', '📎', '💡', '🎯', '🏆', '🔑', '💳'] },
-    { name: '📚 공부 · 업무 · 취미', items: ['📚', '📖', '📓', '📒', '🖊️', '🖍️', '📐', '🖥️', '⌨️', '🖱️', '📊', '📈', '🎨', '🧶', '🪡', '🎹', '🎸', '🎮', '🧩', '📷', '🎧'] },
-    { name: '🍓 디저트 · 간식 · 카페', items: ['🍓', '🍰', '🧁', '🍩', '🍪', '🍫', '🍮', '🍨', '🍧', '🍦', '🥐', '🥯', '🥞', '🧇', '🍡', '🍬', '🍭', '🍒', '🍑', '🍇', '🥭'] },
-    { name: '🍱 식사 · 음료 · 요리', items: ['☕', '🧋', '🍵', '🥛', '🥤', '🧃', '🍺', '🍷', '🥂', '🥟', '🍕', '🍔', '🍟', '🍜', '🍝', '🍣', '🍗', '🍱', '🥗', '🍲', '🍙'] },
-    { name: '💄 뷰티 · 패션 · 쇼핑', items: ['🛍️', '💄', '💅', '🧴', '🪞', '👗', '👚', '👖', '👠', '👟', '👜', '🎀', '💍', '👑', '🎁', '🏷️', '🧸', '🕶️', '🧣', '🧤', '🧦'] },
-    { name: '✈️ 여행 · 외출 · 교통', items: ['✈️', '🚗', '🚕', '🚌', '🚆', '🚇', '🚲', '🛴', '🏨', '🏖️', '🏝️', '🏔️', '⛺', '🎡', '🎢', '🗽', '🗺️', '🧳', '🎫', '⛽', '🚦'] },
-    { name: '🎉 기념일 · 파티 · 데이트', items: ['🎂', '🎉', '🎊', '🎈', '💐', '🌹', '🕯️', '🎇', '🎆', '🎬', '🎭', '🎤', '🎟️', '🎠', '💒', '💍', '💌', '🥂', '🍾', '💝', '🎀'] },
-    { name: '💊 건강 · 운동 · 휴식', items: ['💊', '🩺', '🦷', '🩹', '🧴', '💪', '🏃‍♀️', '🧘‍♀️', '🚴‍♀️', '🏊‍♀️', '🏋️‍♀️', '🫧', '🛁', '🚿', '😴', '🛌', '🛏️', '☕', '🍵', '🌿', '🍀'] },
-    { name: '🐰 귀여운 동물 친구', items: ['🐰', '🐱', '🐶', '🧸', '🐥', '🐼', '🐹', '🦊', '🐸', '🐨', '🐧', '🦄', '🐷', '🐮', '🦁', '🐯', '🦭', '🦦', '🦋', '🐝', '🐾'] },
-    { name: '🌸 날씨 · 계절 · 하트', items: ['🌸', '🌷', '🌼', '🌻', '🌺', '🍁', '🍂', '☃️', '❄️', '🎄', '🌈', '☀️', '⛅', '🌧️', '⚡', '🌙', '⭐', '🌟', '💕', '💖', '🫶'] }
+    { name: '✨ 자주 쓰는 · 할 일', items: ['✨', '📌', '📝', '✅', '⏰', '🔔', '💼', '💻', '📞', '💌', '📦', '🧹', '🧺', '🗓️', '✏️', '📎', '💡', '🎯', '🏆', '🔑', '💳', '🗂️', '🔖', '🧾', '📋'] },
+    { name: '📚 공부 · 업무 · 취미', items: ['📚', '📖', '📓', '📒', '🖊️', '🖍️', '📐', '🖥️', '⌨️', '🖱️', '📊', '📈', '🎨', '🧶', '🪡', '🎹', '🎸', '🎮', '🧩', '📷', '🎧', '🎲', '🧵', '🪄', '🖌️'] },
+    { name: '🍓 디저트 · 간식 · 카페', items: ['🍓', '🍰', '🧁', '🍩', '🍪', '🍫', '🍮', '🍨', '🍧', '🍦', '🥐', '🥯', '🥞', '🧇', '🍡', '🍬', '🍭', '🍒', '🍑', '🍇', '🥭', '🥧', '🍿', '🍯', '🥨'] },
+    { name: '🍱 식사 · 음료 · 요리', items: ['☕', '🧋', '🍵', '🥛', '🥤', '🧃', '🍺', '🍷', '🥂', '🥟', '🍕', '🍔', '🍟', '🍜', '🍝', '🍣', '🍗', '🍱', '🥗', '🍲', '🍙', '🍳', '🥘', '🌮', '🥪'] },
+    { name: '💄 뷰티 · 패션 · 쇼핑', items: ['🛍️', '💄', '💅', '🧴', '🪞', '👗', '👚', '👖', '👠', '👟', '👜', '🎀', '💍', '👑', '🎁', '🏷️', '🧸', '🕶️', '🧣', '🧤', '🧦', '👒', '🥿', '🧥', '🧢'] },
+    { name: '✈️ 여행 · 외출 · 교통', items: ['✈️', '🚗', '🚕', '🚌', '🚆', '🚇', '🚲', '🛴', '🏨', '🏖️', '🏝️', '🏔️', '⛺', '🎡', '🎢', '🗽', '🗺️', '🧳', '🎫', '⛽', '🚦', '🚢', '🎒', '🗼', '🛶'] },
+    { name: '🎉 기념일 · 파티 · 데이트', items: ['🎂', '🎉', '🎊', '🎈', '💐', '🌹', '🕯️', '🎇', '🎆', '🎬', '🎭', '🎤', '🎟️', '🎠', '💒', '💍', '💌', '🥂', '🍾', '💝', '🎀', '🥳', '🎗️', '🎪', '🎶'] },
+    { name: '💊 건강 · 운동 · 휴식', items: ['💊', '🩺', '🦷', '🩹', '🧴', '💪', '🏃‍♀️', '🧘‍♀️', '🚴‍♀️', '🏊‍♀️', '🏋️‍♀️', '🫧', '🛁', '🚿', '😴', '🛌', '🛏️', '☕', '🍵', '🌿', '🍀', '🥕', '🍎', '🪥', '🧼'] },
+    { name: '🐰 귀여운 동물 친구', items: ['🐰', '🐱', '🐶', '🧸', '🐥', '🐼', '🐹', '🦊', '🐸', '🐨', '🐧', '🦄', '🐷', '🐮', '🦁', '🐯', '🦭', '🦦', '🦋', '🐝', '🐾', '🐢', '🐳', '🐬', '🦕'] },
+    { name: '🌸 날씨 · 계절 · 하트', items: ['🌸', '🌷', '🌼', '🌻', '🌺', '🍁', '🍂', '☃️', '❄️', '🎄', '🌈', '☀️', '⛅', '🌧️', '⚡', '🌙', '⭐', '🌟', '💕', '💖', '🫶', '🌊', '🌲', '🪴', '💫'] },
+    { name: '❄️ 겨울 · 연말', items: ['⛄', '🎅', '🤶', '🦌', '🌰', '🍊', '🧊', '🔥', '🪵', '🌨️', '🏂', '⛷️', '🛷', '🥶', '🎿', '⛸️'] },
+    { name: '😊 감정 · 표정', items: ['😊', '🥰', '😍', '😆', '😭', '😅', '🙃', '🤗', '🥹', '😌', '😎', '🤩', '😤', '🥲', '🫠', '😇', '🤭', '🫢', '😳', '🙄', '🥱', '🤤', '😶', '🫣', '🥴'] }
   ];
-
   const THEMES = [
     { id: 'bunny', name: '모찌 토끼', quote: ['깡총! 오늘도 귀여운 하루 시작해 볼까? 🍓', '물 한 모금 마시고 천천히 해치워요! 🫧', '할 일 다 끝내면 딸기 케이크 타임~ 🍰'] },
     { id: 'cat', name: '크림 냥이', quote: ['야옹~ 오늘도 기분 좋게 시작해요! 🐾', '기지개 한 번 쭉 펴고 하나씩 해봐요 ☁️', '오늘도 최고로 잘하고 있어요 냥! ✨'] },
@@ -1669,7 +1635,6 @@
     localStorage.setItem('deskmate_todo_seed1', JSON.stringify({ id: 'seed1', text: '물 5잔 마시기', emoji: '🫧', done: false, date: t }));
     localStorage.setItem('deskmate_todo_seed2', JSON.stringify({ id: 'seed2', text: '오늘 기분 좋은 일 하나 찾기', emoji: '✨', done: false, date: t }));
     localStorage.setItem('deskmate_dday_xmas', JSON.stringify({ id: 'xmas', title: '크리스마스', emoji: '🎄', date: `${new Date().getFullYear()}-12-25`, mode: 'down' }));
-    localStorage.setItem('deskmate_countdown', JSON.stringify({ label: '퇴근까지', time: '18:00' }));
     localStorage.setItem('deskmate_theme', 'bunny');
     localStorage.setItem('deskmate_initialized', '1');
   }
@@ -1823,6 +1788,9 @@
   });
 
   refreshAllStrips();
+  // 스티커 종류 수는 목록에서 자동 계산 (개수를 손으로 고치지 않아도 되게)
+  const STICKER_TOTAL = new Set(STICKER_CATEGORIES.flatMap(c => c.items)).size;
+  document.getElementById('stickerModalTitle').textContent = `🎀 스티커 더보기 (${STICKER_TOTAL}종)`;
 
   // Tabs
   function switchTab(tabName) {
@@ -1832,8 +1800,6 @@
   document.querySelectorAll('.nav-tab').forEach(b => {
     b.addEventListener('click', () => switchTab(b.dataset.tab));
   });
-  document.getElementById('goCountdownBox').addEventListener('click', () => switchTab('dday'));
-  document.getElementById('goDdayBox').addEventListener('click', () => switchTab('dday'));
   document.getElementById('homeAddDdayBtn').addEventListener('click', () => switchTab('dday'));
 
   // Todos Rendering
@@ -2101,45 +2067,7 @@
     if (e.key === 'Enter') document.getElementById('expAddBtn').click();
   });
 
-  // Countdown & D-Day
-  function getCountdownConfig() {
-    try {
-      return JSON.parse(localStorage.getItem('deskmate_countdown')) || { label: '퇴근까지', time: '18:00' };
-    } catch { return { label: '퇴근까지', time: '18:00' }; }
-  }
-
-  function loadCountdownInputs() {
-    const cfg = getCountdownConfig();
-    document.getElementById('cdLabelInput').value = cfg.label;
-    document.getElementById('cdTimeInput').value = cfg.time;
-  }
-
-  document.getElementById('cdSaveBtn').addEventListener('click', () => {
-    const label = document.getElementById('cdLabelInput').value.trim() || '목표 시간';
-    const time = document.getElementById('cdTimeInput').value || '18:00';
-    localStorage.setItem('deskmate_countdown', JSON.stringify({ label, time }));
-    updateCountdown();
-  });
-
-  function updateCountdown() {
-    const cfg = getCountdownConfig();
-    const [hh, mm] = (cfg.time || '18:00').split(':').map(Number);
-    const now = new Date();
-    const target = new Date(now.getFullYear(), now.getMonth(), now.getDate(), hh, mm, 0);
-    let diff = Math.floor((target - now) / 1000);
-    let text = '완료! 🎉';
-    if (diff > 0) {
-      const h = Math.floor(diff / 3600);
-      const m = Math.floor((diff % 3600) / 60);
-      const s = diff % 60;
-      text = `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
-    }
-    document.getElementById('miniCountdownLabel').textContent = `⏰ ${cfg.label}`;
-    document.getElementById('miniCountdownVal').textContent = text;
-    document.getElementById('cdDisplayLabel').textContent = `${cfg.label} (${cfg.time})`;
-    document.getElementById('cdBigTimer').textContent = text;
-  }
-
+  // D-Day
   function calcDday(dateStr, mode) {
     const now = new Date();
     const todayZero = new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -2165,16 +2093,7 @@
 
   function renderDdays() {
     const list = getDdays();
-    const upcoming = list.find(d => d.mode !== 'up' && !calcDday(d.date, d.mode).startsWith('D+')) || list[0];
-    if (upcoming) {
-      document.getElementById('miniDdayLabel').textContent = `${upcoming.emoji || '⏳'} ${upcoming.title}`;
-      document.getElementById('miniDdayVal').textContent = calcDday(upcoming.date, upcoming.mode);
-      document.getElementById('miniDdaySub').textContent = upcoming.date;
-    } else {
-      document.getElementById('miniDdayLabel').textContent = '⏳ 디데이';
-      document.getElementById('miniDdayVal').textContent = '추가하기';
-      document.getElementById('miniDdaySub').textContent = '눌러서 등록하기';
-    }
+    document.getElementById('ddayCountPill').textContent = `${list.length}개`;
 
     const homeList = document.getElementById('homeDdayList');
     if (!list.length) {
@@ -2367,9 +2286,6 @@
   renderCalendar();
   renderExpenses();
   renderDdays();
-  loadCountdownInputs();
-  updateCountdown();
-  setInterval(updateCountdown, 1000);
 })();
 </script>
 <script>
