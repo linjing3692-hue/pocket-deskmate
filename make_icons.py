@@ -110,6 +110,6 @@ if __name__ == "__main__":
     save(full, "apple-touch-icon.png", 180)
     # 마스커블(안전 영역 80%): 캐릭터를 조금 줄여 여백 확보
     maskable = draw_redpanda(S, 0.82)
-    maskable.save("icon-maskable-512.png")
+    save(maskable, "icon-maskable-512.png", 512)
     save(maskable, "icon-maskable-192.png", 192)
     print("icons written")
